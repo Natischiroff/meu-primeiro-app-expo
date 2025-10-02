@@ -31,4 +31,4 @@ const estilos= StyaleSheet.create({
         paddingVertical:8,
         paddingHorizontal:16,
     }
-})
+})             

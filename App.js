@@ -1,22 +1,24 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
-import Meunome from './componentes/primeiroComponente.js'
+import {SafeAreaView} from "react-native-safe-area-context";
+import {useFonts,Montserrat_400Regalur,Montserrat_700Bold } from '@expo-google-fonts/montserrat';
+
 
 export default function App() {
+
+  const {fonteCarregada} = useFonts({
+    "MontserratRegular": Montserrat_400Regalur,
+    "MontserrarBold": Montserrat_700Bold,
+  }
+
+  )
   return (
-    <View style={styles.container}>
-      <Text>Natalia Schiroff!</Text>
-      <Meunome /> 
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaView>
+      <StatusBar />
+
+    </SafeAreaView>
+    
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+
